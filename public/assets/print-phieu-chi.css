@@ -1,0 +1,10 @@
+@page { size: A4 portrait; margin: 12mm; }
+body{font-family:'Times New Roman',serif;font-size:12pt;margin:0;background:#d9d9d9}
+.page{width:186mm;min-height:273mm;margin:8px auto;background:#fff;padding:8mm;box-sizing:border-box}
+.head{width:100%;border-collapse:collapse}.head td{vertical-align:top}.right{text-align:right}.center{text-align:center}
+h1{text-align:center;margin:4mm 0 1mm}
+p{margin:2mm 0}
+.sign{width:100%;border-collapse:collapse;margin-top:8mm;table-layout:fixed}.sign td{text-align:center;vertical-align:top}
+.space{height:24mm}
+.print-actions{width:186mm;margin:8px auto;display:flex;justify-content:space-between}
+@media print{body{background:#fff}.page{width:auto;min-height:auto;margin:0;padding:0}.no-print{display:none}}
